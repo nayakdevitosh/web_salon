@@ -1,0 +1,6 @@
+{
+  "name": "Aura Unisex Salon",
+  "description": "Premium hair, beauty, grooming, and wellness services for men and women.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
